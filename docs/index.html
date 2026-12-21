@@ -12,7 +12,7 @@
     <meta property="og:type" content="website">
     <meta property="og:title" content="CS Training Center | Seu Corpo, Sua Casa">
     <meta property="og:description" content="Academia completa em São Sebastião da Grama com musculação, aulas de funcional, jump, dança, muay thai e pilates.">
-    <meta property="og:image" content="assets/images/hero.PNG">
+    <meta property="og:image" content="https://lucasanadao.github.io/siteCSTrainingCenter/assets/images/web/og.jpg">
     <meta property="og:url" content="https://lucasanadao.github.io/siteCSTrainingCenter/">
     <meta property="og:site_name" content="CS Training Center">
     <meta property="og:locale" content="pt_BR">
@@ -20,11 +20,11 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="CS Training Center | Seu Corpo, Sua Casa">
     <meta name="twitter:description" content="Academia completa em São Sebastião da Grama com musculação, aulas de funcional, jump, dança, muay thai e pilates.">
-    <meta name="twitter:image" content="assets/images/hero.PNG">
+    <meta name="twitter:image" content="https://lucasanadao.github.io/siteCSTrainingCenter/assets/images/web/og.jpg">
 
     <link rel="canonical" href="https://lucasanadao.github.io/siteCSTrainingCenter/">
-    <link rel="icon" type="image/png" href="assets/icons/logo.png">
-    <link rel="apple-touch-icon" href="assets/icons/logo.png">
+    <link rel="icon" type="image/png" href="assets/icons/favicon.png">
+    <link rel="apple-touch-icon" href="assets/icons/favicon.png">
 
     <title>CS Training Center | Academia em São Sebastião da Grama – Seu Corpo, Sua Casa</title>
 
@@ -34,8 +34,8 @@
         "@type": "HealthClub",
         "name": "CS Training Center",
         "description": "Academia completa em São Sebastião da Grama com musculação, aulas de funcional, jump, dança, muay thai e pilates.",
-        "logo": "assets/icons/logo.png",
-        "image": "assets/images/hero.PNG",
+        "logo": "https://lucasanadao.github.io/siteCSTrainingCenter/assets/icons/logo.png",
+        "image": "https://lucasanadao.github.io/siteCSTrainingCenter/assets/images/web/og.jpg",
         "telephone": "+55-19-98350-7646",
         "address": {
             "@type": "PostalAddress",
@@ -50,12 +50,6 @@
                 "@type": "OpeningHoursSpecification",
                 "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
                 "opens": "05:00",
-                "closes": "12:00"
-            },
-            {
-                "@type": "OpeningHoursSpecification",
-                "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
-                "opens": "13:00",
                 "closes": "22:00"
             },
             {
@@ -76,8 +70,8 @@
         "@type": "VideoObject",
         "name": "Tour pela CS Training Center",
         "description": "Conheça a estrutura da CS Training Center em São Sebastião da Grama: equipamentos modernos, área de aeróbicos e ambiente de treino.",
-        "thumbnailUrl": "assets/images/galeria/IMG_0424.PNG",
-        "contentUrl": "assets/video/sobre.mp4",
+        "thumbnailUrl": "https://lucasanadao.github.io/siteCSTrainingCenter/assets/images/web/galeria/img_1456.webp",
+        "contentUrl": "https://lucasanadao.github.io/siteCSTrainingCenter/assets/video/sobre.mp4",
         "uploadDate": "2026-04-19"
     }
     </script>
@@ -86,6 +80,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
+    <link rel="preload" as="image" href="assets/images/web/hero.webp">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -96,7 +91,7 @@
     <header class="header" id="header">
         <nav class="nav container">
             <a href="#home" class="nav__logo" aria-label="CS Training Center - Página inicial">
-                <img src="assets/icons/logo.png" alt="CS Training Center" width="200" height="100">
+                <img src="assets/icons/logo-claro.webp" alt="CS Training Center" width="600" height="300">
             </a>
 
             <button class="nav__toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navMenu">
@@ -130,16 +125,16 @@
         <section class="hero" aria-label="Apresentação da academia">
             <div class="hero__overlay" aria-hidden="true"></div>
             <div class="hero__content container">
-                <p class="hero__label">
-                    <span class="hero__label-dot" aria-hidden="true"></span>
-                    Academia em São Sebastião da Grama
-                </p>
                 <h1 class="hero__title">
-                    <img src="assets/icons/slogan.png" alt="Seu Corpo, Sua Casa" class="hero__slogan-img" width="560" height="180">
+                    <img src="assets/icons/slogan.webp" alt="" class="hero__slogan-img" width="1200" height="473">
                     <span class="visually-hidden">CS Training Center — Seu Corpo, Sua Casa</span>
                 </h1>
                 <p class="hero__subtitle">
                     Estrutura de ponta, equipe dedicada e um ambiente que faz você querer voltar todos os dias.
+                </p>
+                <p class="hero__local">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    Academia em São Sebastião da Grama
                 </p>
                 <div class="hero__actions">
                     <a href="https://wa.me/5519983507646?text=Olá!%20Quero%20saber%20mais%20sobre%20a%20CS%20Training%20Center."
@@ -165,7 +160,6 @@
         <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Quem Somos</span>
                     <h2 class="section-title" id="sobre-titulo">Sobre a CS Training Center</h2>
                 </div>
                 <div class="sobre__grid">
@@ -200,7 +194,7 @@
                             id="sobreVideo"
                             class="sobre__video"
                             src="assets/video/sobre.mp4"
-                            poster="assets/images/galeria/IMG_1456.PNG"
+                            poster="assets/images/web/galeria/img_1456.webp"
                             muted
                             loop
                             playsinline
@@ -218,95 +212,276 @@
             </div>
         </section>
 
-        <!-- ========== SERVIÇOS ========== -->
+        <!-- ========== SERVIÇOS ==========
+             Para completar: troque os <dd class="a-definir"> pelos dados reais (sem a classe)
+             e os blocos .servico__media--vazio por uma <img> como a dos outros serviços. -->
         <section class="servicos" id="servicos" aria-labelledby="servicos-titulo">
             <div class="container">
-                <div class="section-header section-header--light">
-                    <span class="section-tag">O que Oferecemos</span>
+                <div class="section-header">
                     <h2 class="section-title" id="servicos-titulo">Nossos Serviços</h2>
                     <p class="section-subtitle">Modalidades pensadas para todos os objetivos e perfis</p>
                 </div>
-                <div class="servicos__grid">
-
-                    <article class="servico-card">
-                        <div class="servico-card__icon" aria-hidden="true">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 4v16M18 4v16M2 8h4M18 8h4M2 16h4M18 16h4M6 12h12"/></svg>
-                        </div>
-                        <h3>Musculação</h3>
-                        <p>Equipamentos modernos e atualizados para seu desenvolvimento físico com segurança e eficiência.</p>
-                    </article>
-
-                    <article class="servico-card">
-                        <div class="servico-card__icon" aria-hidden="true">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
-                        </div>
-                        <h3>Aeróbios</h3>
-                        <p>Área completa com esteiras, bikes e elípticos para seu condicionamento cardiovascular.</p>
-                    </article>
-
-                    <article class="servico-card">
-                        <div class="servico-card__icon" aria-hidden="true">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                        </div>
-                        <h3>Funcional</h3>
-                        <p>Aulas dinâmicas com movimentos funcionais que melhoram sua performance no dia a dia.</p>
-                    </article>
-
-                    <article class="servico-card">
-                        <div class="servico-card__icon" aria-hidden="true">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-                        </div>
-                        <h3>Jump</h3>
-                        <p>Aulas na mini-cama elástica que trabalham equilíbrio, coordenação e queima calórica intensa.</p>
-                    </article>
-
-                    <article class="servico-card">
-                        <div class="servico-card__icon" aria-hidden="true">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                        </div>
-                        <h3>Dança</h3>
-                        <p>Aulas animadas que combinam movimento, ritmo e diversão para resultados físicos e bem-estar.</p>
-                    </article>
-
-                    <article class="servico-card">
-                        <div class="servico-card__icon" aria-hidden="true">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg>
-                        </div>
-                        <h3>Muay Thai</h3>
-                        <p>Arte marcial completa que desenvolve força, resistência, agilidade e autodisciplina.</p>
-                    </article>
-
-                    <article class="servico-card">
-                        <div class="servico-card__icon" aria-hidden="true">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a5 5 0 0 1 5 5c0 2-1 3.5-2.5 4.5"/><path d="M7 7a5 5 0 0 0 5 5"/><path d="M3 17c0-3 2.5-5 6-5h6c3.5 0 6 2 6 5"/><line x1="12" y1="12" x2="12" y2="22"/></svg>
-                        </div>
-                        <h3>Pilates</h3>
-                        <p>Método que fortalece o core, melhora a postura, flexibilidade e proporciona bem-estar físico e mental.</p>
-                    </article>
-
-                    <article class="servico-card servico-card--cta">
-                        <div class="servico-card__icon" aria-hidden="true">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-                        </div>
-                        <h3>Não encontrou?</h3>
-                        <p>Fale com a gente no WhatsApp e descubra todas as nossas aulas e horários.</p>
-                        <a href="https://wa.me/5519983507646?text=Olá!%20Gostaria%20de%20saber%20quais%20modalidades%20vocês%20oferecem."
-                           class="servico-card__link"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Falar no WhatsApp →
-                        </a>
-                    </article>
-
-                </div>
             </div>
+            <div class="servicos__carousel" id="servicosCarousel">
+                <nav class="servicos__tabs" aria-label="Escolher serviço">
+                    <a href="#servico-musculacao">Musculação</a>
+                    <a href="#servico-aerobios">Aeróbios</a>
+                    <a href="#servico-funcional">Funcional</a>
+                    <a href="#servico-jump">Jump</a>
+                    <a href="#servico-danca">Dança</a>
+                    <a href="#servico-muay-thai">Muay Thai</a>
+                    <a href="#servico-pilates">Pilates</a>
+                    <a href="#servico-cs-run">CS Run</a>
+                    <a href="#servico-na-medida">Na Medida</a>
+                </nav>
+                <ul class="servicos__track" role="list" tabindex="0" aria-label="Serviços, use as setas do teclado para navegar">
+                    <li class="servico" id="servico-musculacao">
+                        <div class="servico__media">
+                            <img src="assets/images/web/servicos/musculacao.webp" alt="Aluno treinando na musculação da CS" width="900" height="1000" loading="lazy">
+                        </div>
+                        <div class="servico__info">
+                            <h3>Musculação</h3>
+                            <p>Equipamentos modernos e atualizados para seu desenvolvimento físico com segurança e eficiência.</p>
+                            <dl>
+                                <div>
+                                    <dt>Horários</dt>
+                                    <dd>Seg. a Sex. <span class="hora">05:00–22:00</span><br>Sáb. e Dom. <span class="hora">07:00–11:00</span></dd>
+                                </div>
+                                <div>
+                                    <dt>Professor(a)</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Indicado para</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                            </dl>
+                            <a href="https://wa.me/5519983507646?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20Muscula%C3%A7%C3%A3o%20na%20CS."
+                               class="btn btn--primary" target="_blank" rel="noopener noreferrer">Perguntar sobre Musculação</a>
+                        </div>
+                    </li>
+                    <li class="servico" id="servico-aerobios">
+                        <div class="servico__media">
+                            <img src="assets/images/web/servicos/aerobios.webp" alt="Aluna na escada e alunos nas esteiras da CS" width="900" height="1000" loading="lazy">
+                        </div>
+                        <div class="servico__info">
+                            <h3>Aeróbios</h3>
+                            <p>Área completa com esteiras, bikes e elípticos para seu condicionamento cardiovascular.</p>
+                            <dl>
+                                <div>
+                                    <dt>Horários</dt>
+                                    <dd>Seg. a Sex. <span class="hora">05:00–22:00</span><br>Sáb. e Dom. <span class="hora">07:00–11:00</span></dd>
+                                </div>
+                                <div>
+                                    <dt>Professor(a)</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Indicado para</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                            </dl>
+                            <a href="https://wa.me/5519983507646?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20Aer%C3%B3bios%20na%20CS."
+                               class="btn btn--primary" target="_blank" rel="noopener noreferrer">Perguntar sobre Aeróbios</a>
+                        </div>
+                    </li>
+                    <li class="servico" id="servico-funcional">
+                        <div class="servico__media servico__media--vazio">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                            <span>Foto em breve</span>
+                        </div>
+                        <div class="servico__info">
+                            <h3>Funcional</h3>
+                            <p>Aulas dinâmicas com movimentos funcionais que melhoram sua performance no dia a dia.</p>
+                            <dl>
+                                <div>
+                                    <dt>Horários</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Professor(a)</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Indicado para</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                            </dl>
+                            <a href="https://wa.me/5519983507646?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20Funcional%20na%20CS."
+                               class="btn btn--primary" target="_blank" rel="noopener noreferrer">Perguntar sobre Funcional</a>
+                        </div>
+                    </li>
+                    <li class="servico" id="servico-jump">
+                        <div class="servico__media">
+                            <img src="assets/images/web/servicos/jump.webp" alt="Turma de jump com as mini-camas elásticas" width="900" height="1000" loading="lazy">
+                        </div>
+                        <div class="servico__info">
+                            <h3>Jump</h3>
+                            <p>Aulas na mini-cama elástica que trabalham equilíbrio, coordenação e queima calórica intensa.</p>
+                            <dl>
+                                <div>
+                                    <dt>Horários</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Professor(a)</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Indicado para</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                            </dl>
+                            <a href="https://wa.me/5519983507646?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20Jump%20na%20CS."
+                               class="btn btn--primary" target="_blank" rel="noopener noreferrer">Perguntar sobre Jump</a>
+                        </div>
+                    </li>
+                    <li class="servico" id="servico-danca">
+                        <div class="servico__media servico__media--vazio">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                            <span>Foto em breve</span>
+                        </div>
+                        <div class="servico__info">
+                            <h3>Dança</h3>
+                            <p>Aulas animadas que combinam movimento, ritmo e diversão para resultados físicos e bem-estar.</p>
+                            <dl>
+                                <div>
+                                    <dt>Horários</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Professor(a)</dt>
+                                    <dd>Fernanda de Paula</dd>
+                                </div>
+                                <div>
+                                    <dt>Indicado para</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                            </dl>
+                            <a href="https://wa.me/5519983507646?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20Dan%C3%A7a%20na%20CS."
+                               class="btn btn--primary" target="_blank" rel="noopener noreferrer">Perguntar sobre Dança</a>
+                        </div>
+                    </li>
+                    <li class="servico" id="servico-muay-thai">
+                        <div class="servico__media servico__media--vazio">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg>
+                            <span>Foto em breve</span>
+                        </div>
+                        <div class="servico__info">
+                            <h3>Muay Thai</h3>
+                            <p>Arte marcial completa que desenvolve força, resistência, agilidade e autodisciplina.</p>
+                            <dl>
+                                <div>
+                                    <dt>Horários</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Professor(a)</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Indicado para</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                            </dl>
+                            <a href="https://wa.me/5519983507646?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20Muay%20Thai%20na%20CS."
+                               class="btn btn--primary" target="_blank" rel="noopener noreferrer">Perguntar sobre Muay Thai</a>
+                        </div>
+                    </li>
+                    <li class="servico" id="servico-pilates">
+                        <div class="servico__media">
+                            <img src="assets/images/web/servicos/pilates.webp" alt="Larissa, professora de pilates, sentada na bola" width="900" height="1000" loading="lazy">
+                        </div>
+                        <div class="servico__info">
+                            <h3>Pilates</h3>
+                            <p>Método que fortalece o core, melhora a postura, flexibilidade e proporciona bem-estar físico e mental.</p>
+                            <dl>
+                                <div>
+                                    <dt>Horários</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Professor(a)</dt>
+                                    <dd>Larissa</dd>
+                                </div>
+                                <div>
+                                    <dt>Indicado para</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                            </dl>
+                            <a href="https://wa.me/5519983507646?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20Pilates%20na%20CS."
+                               class="btn btn--primary" target="_blank" rel="noopener noreferrer">Perguntar sobre Pilates</a>
+                        </div>
+                    </li>
+                    <li class="servico" id="servico-cs-run">
+                        <div class="servico__media servico__media--vazio">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9.5 2h5"/></svg>
+                            <span>Foto em breve</span>
+                        </div>
+                        <div class="servico__info">
+                            <h3>CS Run</h3>
+                            <p>Projeto de corrida da CS, com incentivo, preparação e participação em provas.</p>
+                            <dl>
+                                <div>
+                                    <dt>Horários</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Professor(a)</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Indicado para</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                            </dl>
+                            <a href="https://wa.me/5519983507646?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20CS%20Run%20na%20CS."
+                               class="btn btn--primary" target="_blank" rel="noopener noreferrer">Perguntar sobre CS Run</a>
+                        </div>
+                    </li>
+                    <li class="servico" id="servico-na-medida">
+                        <div class="servico__media servico__media--vazio">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+                            <span>Foto em breve</span>
+                        </div>
+                        <div class="servico__info">
+                            <h3>Na Medida</h3>
+                            <p>Grupo focado em hábitos, superação e evolução no ritmo de cada uma.</p>
+                            <dl>
+                                <div>
+                                    <dt>Horários</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Professor(a)</dt>
+                                    <dd class="a-definir">A definir</dd>
+                                </div>
+                                <div>
+                                    <dt>Indicado para</dt>
+                                    <dd>Mulheres</dd>
+                                </div>
+                            </dl>
+                            <a href="https://wa.me/5519983507646?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20Na%20Medida%20na%20CS."
+                               class="btn btn--primary" target="_blank" rel="noopener noreferrer">Perguntar sobre Na Medida</a>
+                        </div>
+                    </li>
+                </ul>
+                <div class="servicos__controls container">
+                    <button type="button" id="servicosPrev"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg><span class="visually-hidden">Serviço anterior:</span><strong></strong></button>
+                    <button type="button" id="servicosNext"><span class="visually-hidden">Próximo serviço:</span><strong></strong><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
+                </div>
+                <p class="visually-hidden" id="servicosStatus" role="status"></p>
+            </div>
+            <p class="servicos__ajuda container">
+                Não encontrou o que procura?
+                <a href="https://wa.me/5519983507646?text=Ol%C3%A1%21%20Gostaria%20de%20saber%20quais%20modalidades%20voc%C3%AAs%20oferecem." target="_blank" rel="noopener noreferrer">Fale com a gente no WhatsApp</a>
+            </p>
         </section>
 
         <!-- ========== PLANOS ========== -->
         <section class="planos" id="planos" aria-labelledby="planos-titulo">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Invista em Você</span>
                     <h2 class="section-title" id="planos-titulo">Nossos Planos</h2>
                     <p class="section-subtitle">Encontre o plano ideal para seus objetivos</p>
                 </div>
@@ -417,7 +592,6 @@
         <section class="galeria" id="galeria" aria-labelledby="galeria-titulo">
             <div class="container">
                 <div class="section-header section-header--light">
-                    <span class="section-tag">Nossa Estrutura</span>
                     <h2 class="section-title" id="galeria-titulo">Galeria</h2>
                     <p class="section-subtitle">Arraste, toque nas miniaturas ou use as setas para navegar</p>
                 </div>
@@ -441,7 +615,6 @@
         <section class="equipe" id="equipe" aria-labelledby="equipe-titulo">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-tag">Nossos Profissionais</span>
                     <h2 class="section-title" id="equipe-titulo">Nossa Equipe</h2>
                     <p class="section-subtitle">Profissionais qualificados e dedicados ao seu resultado</p>
                 </div>
@@ -449,7 +622,7 @@
 
                     <article class="professor-card">
                         <div class="professor-card__photo">
-                            <img src="assets/images/equipe/cristhian.jpeg"
+                            <img src="assets/images/web/equipe/cristhian.webp"
                                  alt="Cristhian - Fundador e Professor de Educação Física"
                                  loading="lazy" width="300" height="300">
                         </div>
@@ -461,7 +634,7 @@
 
                     <article class="professor-card">
                         <div class="professor-card__photo">
-                            <img src="assets/images/equipe/andre.jpg"
+                            <img src="assets/images/web/equipe/andre.webp"
                                  alt="André - Professor de Educação Física"
                                  loading="lazy" width="300" height="300">
                         </div>
@@ -473,7 +646,7 @@
 
                     <article class="professor-card">
                         <div class="professor-card__photo">
-                            <img src="assets/images/equipe/rodrigo.PNG"
+                            <img src="assets/images/web/equipe/rodrigo.webp"
                                  alt="Rodrigo - Professor de Educação Física"
                                  loading="lazy" width="300" height="300">
                         </div>
@@ -485,7 +658,7 @@
 
                     <article class="professor-card">
                         <div class="professor-card__photo">
-                            <img src="assets/images/equipe/karina.PNG"
+                            <img src="assets/images/web/equipe/karina.webp"
                                  alt="Karina - Professora de Educação Física"
                                  loading="lazy" width="300" height="300">
                         </div>
@@ -497,7 +670,7 @@
 
                     <article class="professor-card">
                         <div class="professor-card__photo">
-                            <img src="assets/images/equipe/larissa.PNG"
+                            <img src="assets/images/web/equipe/larissa.webp"
                                  alt="Larissa - Professora de Pilates"
                                  loading="lazy" width="300" height="300">
                         </div>
@@ -515,7 +688,6 @@
         <section class="contato" id="contato" aria-labelledby="contato-titulo">
             <div class="container">
                 <div class="section-header section-header--light">
-                    <span class="section-tag">Fale Conosco</span>
                     <h2 class="section-title" id="contato-titulo">Contato</h2>
                 </div>
                 <div class="contato__grid">
@@ -565,7 +737,7 @@
                             </div>
                             <div>
                                 <h3>Horários</h3>
-                                <p><strong>Seg. a Sex.:</strong> 05:00–12:00 e 13:00–22:00</p>
+                                <p><strong>Seg. a Sex.:</strong> 05:00–22:00</p>
                                 <p><strong>Sáb. e Dom.:</strong> 07:00–11:00</p>
                             </div>
                         </div>
@@ -597,7 +769,7 @@
 
                 <div class="footer__brand">
                     <a href="#home" aria-label="CS Training Center - Voltar ao início">
-                        <img src="assets/icons/logo.png" alt="CS Training Center" width="120" height="48">
+                        <img src="assets/icons/logo-claro.webp" alt="CS Training Center" width="600" height="300" loading="lazy">
                     </a>
                     <p>Seu Corpo, Sua Casa</p>
                     <div class="footer__social">
@@ -639,7 +811,7 @@
 
                 <div class="footer__hours">
                     <h4>Horários</h4>
-                    <p><strong>Seg. a Sex.</strong><br>05:00–12:00 | 13:00–22:00</p>
+                    <p><strong>Seg. a Sex.</strong><br>05:00–22:00</p>
                     <p><strong>Sáb. e Dom.</strong><br>07:00–11:00</p>
                 </div>
 
@@ -674,21 +846,24 @@
         const toggle = document.getElementById('navToggle');
         const menu   = document.getElementById('navMenu');
 
-        toggle.addEventListener('click', () => {
-            const isOpen = menu.classList.toggle('nav__menu--open');
-            toggle.setAttribute('aria-expanded', isOpen);
-            toggle.classList.toggle('nav__toggle--open', isOpen);
-            document.body.style.overflow = isOpen ? 'hidden' : '';
-        });
+        function setMenu(open) {
+            menu.classList.toggle('nav__menu--open', open);
+            toggle.classList.toggle('nav__toggle--open', open);
+            toggle.setAttribute('aria-expanded', open);
+            toggle.setAttribute('aria-label', open ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
+            document.body.style.overflow = open ? 'hidden' : '';
+        }
 
-        document.querySelectorAll('.nav__link').forEach(link => {
-            link.addEventListener('click', () => {
-                menu.classList.remove('nav__menu--open');
-                toggle.classList.remove('nav__toggle--open');
-                toggle.setAttribute('aria-expanded', 'false');
-                document.body.style.overflow = '';
-            });
+        toggle.addEventListener('click', () => setMenu(!menu.classList.contains('nav__menu--open')));
+        document.querySelectorAll('.nav__link').forEach(link => link.addEventListener('click', () => setMenu(false)));
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && menu.classList.contains('nav__menu--open')) {
+                setMenu(false);
+                toggle.focus();
+            }
         });
+        // Se a tela crescer com o menu aberto (ex.: girar o tablet), libera a rolagem
+        window.matchMedia('(min-width: 901px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
 
         // Sticky header + back-to-top visibility
         const header     = document.getElementById('header');
@@ -704,19 +879,18 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
 
-        // Scroll reveal
-        const revealObserver = new IntersectionObserver((entries) => {
+        // Marca no menu a seção que está na tela
+        const navLinks = new Map(
+            Array.from(document.querySelectorAll('.nav__link[href^="#"]')).map(a => [a.hash.slice(1), a])
+        );
+        const sectionObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    revealObserver.unobserve(entry.target);
-                }
+                const link = navLinks.get(entry.target.id);
+                if (entry.isIntersecting) link.setAttribute('aria-current', 'true');
+                else link.removeAttribute('aria-current');
             });
-        }, { threshold: 0.1 });
-
-        document.querySelectorAll(
-            '.servico-card, .plano-card, .professor-card, .sobre__grid, .contato__item, .stat'
-        ).forEach(el => revealObserver.observe(el));
+        }, { rootMargin: '-45% 0px -55% 0px' });
+        navLinks.forEach((_, id) => sectionObserver.observe(document.getElementById(id)));
 
         // Footer year
         const yearEl = document.getElementById('footerYear');
@@ -727,7 +901,8 @@
         const sobreToggle = document.getElementById('sobreVideoToggle');
 
         if (sobreVideo) {
-            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+                || Boolean(navigator.connection && navigator.connection.saveData);
 
             const videoObserver = new IntersectionObserver((entries) => {
                 entries.forEach(entry => {
@@ -761,19 +936,20 @@
     <script>
     // Gallery Carousel
     (function () {
+        const base   = 'assets/images/web/galeria/';
         const images = [
-            { src: 'assets/images/hero.PNG',                    alt: 'CS Training Center — fachada' },
-            { src: 'assets/images/galeria/IMG_0424.PNG',        alt: 'Área de musculação' },
-            { src: 'assets/images/galeria/IMG_1424.PNG',        alt: 'Equipamentos de última geração' },
-            { src: 'assets/images/galeria/IMG_1456.PNG',        alt: 'Área de aulas coletivas' },
-            { src: 'assets/images/galeria/IMG_1699.PNG',        alt: 'Sala de musculação' },
-            { src: 'assets/images/galeria/IMG_1715.PNG',        alt: 'Ambiente CS Training Center' },
-            { src: 'assets/images/galeria/IMG_2663.PNG',        alt: 'Equipamentos modernos' },
-            { src: 'assets/images/galeria/IMG_2664.PNG',        alt: 'Área cardio' },
-            { src: 'assets/images/galeria/IMG_0268.jpg',        alt: 'Detalhes da academia' },
-            { src: 'assets/images/galeria/IMG_0366.jpg',        alt: 'Estrutura moderna' },
-            { src: 'assets/images/galeria/IMG_1599.jpg',        alt: 'Interior da academia' },
-            { src: 'assets/images/galeria/IMG_2546.jpg',        alt: 'Academia CS' },
+            { src: 'hero.webp',     alt: 'Fachada da CS Training Center' },
+            { src: 'img_0424.webp', alt: 'Turma reunida na sala de aulas coletivas' },
+            { src: 'img_1424.webp', alt: 'Aluno treinando no supino articulado' },
+            { src: 'img_1456.webp', alt: 'Salão de musculação com iluminação em LED' },
+            { src: 'img_1699.webp', alt: 'Aluno treinando costas na musculação' },
+            { src: 'img_1715.webp', alt: 'Turma reunida na sala CS Box' },
+            { src: 'img_2663.webp', alt: 'Fachada vermelha com o letreiro CS' },
+            { src: 'img_2664.webp', alt: 'Equipe feminina da CS no salão de musculação' },
+            { src: 'img_0268.webp', alt: 'Equipe e alunos reunidos na academia' },
+            { src: 'img_0366.webp', alt: 'Turma de jump na sala CS Box' },
+            { src: 'img_1599.webp', alt: 'Alunos reunidos em frente à academia' },
+            { src: 'img_2546.webp', alt: 'Escada e esteiras da área de aeróbicos' },
         ];
 
         const track    = document.getElementById('galeriaTrack');
@@ -792,7 +968,7 @@
             const slide = document.createElement('div');
             slide.className = 'galeria-carousel__slide';
             const image = document.createElement('img');
-            image.src     = img.src;
+            image.src     = base + img.src;
             image.alt     = img.alt;
             image.loading = i === 0 ? 'eager' : 'lazy';
             image.decoding = 'async';
@@ -804,7 +980,7 @@
             thumb.setAttribute('aria-label', 'Ver foto ' + (i + 1) + ' de ' + total);
             thumb.setAttribute('role', 'listitem');
             const tImg = document.createElement('img');
-            tImg.src     = img.src;
+            tImg.src     = base + 'thumbs/' + img.src;
             tImg.alt     = '';
             tImg.loading = 'lazy';
             thumb.appendChild(tImg);
@@ -874,6 +1050,7 @@
         counter.textContent = '1 / ' + total;
     })();
     </script>
+    <script src="assets/js/servicos.js" defer></script>
 
 </body>
 </html>
