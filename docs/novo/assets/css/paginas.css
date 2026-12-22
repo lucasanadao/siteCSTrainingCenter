@@ -1,0 +1,167 @@
+/* Módulos das páginas internas (usa as cores e fontes de style.css) */
+
+/* ---------- Mídia em loop (os "gifs" das aulas) ---------- */
+.midia { overflow: hidden; background: var(--ink); }
+.midia:not(.hero__foto) { position: relative; }
+.midia > video, .midia > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.midia--retrato { aspect-ratio: 4 / 5; border-radius: var(--radius); }
+.midia--quadrada { aspect-ratio: 1; border-radius: var(--radius); }
+.midia__vazia { position: absolute; inset: 0; display: grid; place-content: center; background: var(--red); color: #fff; }
+.midia__vazia svg { width: clamp(88px, 13vw, 168px); height: auto; stroke-width: 1.25; }
+.hero .midia__vazia { background: var(--ink-3); padding-left: 22%; }
+.hero .midia__vazia svg { width: clamp(120px, 20vw, 260px); }
+.midia .midia__aviso { position: absolute; left: 50%; bottom: 1.25rem; translate: -50% 0; z-index: 2; margin: 0; }
+.hero .midia__aviso { left: 58%; }
+
+.pausar {
+    position: absolute; right: .75rem; bottom: .75rem; z-index: 2;
+    width: 44px; height: 44px; display: grid; place-items: center;
+    background: rgba(0, 0, 0, .7); border: 0; border-radius: var(--radius); cursor: pointer; transition: background-color .2s;
+}
+.pausar:hover { background: var(--red); }
+.pausar span { width: 14px; height: 16px; border: solid #fff; border-width: 0 5px; }
+.pausar.parado span { width: 0; height: 0; border-width: 9px 0 9px 15px; border-color: transparent transparent transparent #fff; }
+
+/* ---------- Marcas da versão de apresentação ---------- */
+.confirmar {
+    display: inline-block; padding: .1rem .5rem; margin-left: .25rem;
+    background: #ffd23f; color: #2a2000; border-radius: 2px;
+    font: 600 .875rem/1.4 var(--body); font-style: normal; text-transform: none; letter-spacing: 0; white-space: nowrap; vertical-align: .08em;
+}
+.confirmar--vazio { margin-left: 0; }
+.faixa-proposta { padding: .6rem var(--gutter); background: #2a2413; color: #f4ead0; font-size: 1rem; line-height: 1.5; text-align: center; }
+.faixa-proposta .confirmar { margin: 0; }
+.faixa-proposta a { color: #fff; font-weight: 600; text-decoration: underline; text-underline-offset: .25em; white-space: nowrap; }
+.aviso { margin-bottom: 1.5rem; }
+.aviso .confirmar { margin: 0 .35rem 0 0; }
+
+/* ---------- Blocos gerais ---------- */
+.secao { padding-block: var(--section); background: var(--ink-2); }
+.secao.claro { background: var(--paper); }
+.lead { font-size: clamp(1.25rem, 1.8vw, 1.5rem); line-height: 1.5; font-weight: 500; text-wrap: pretty; }
+.acoes { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+.section-header--link { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1.25rem 2rem; }
+
+.topo { background: var(--red); color: #fff; padding-block: clamp(2.5rem, 7vw, 5.5rem); }
+.topo .section-title { font-size: clamp(3.25rem, 9vw, 6rem); }
+.topo p { margin-top: 1rem; font-size: clamp(1.15rem, 1.6vw, 1.35rem); font-weight: 500; line-height: 1.45; }
+.topo strong { font-weight: 600; }
+
+.chamada { background: var(--red); color: #fff; padding-block: clamp(3.5rem, 7vw, 6rem); }
+.chamada p { margin-block: 1rem 2rem; font-size: 1.25rem; font-weight: 500; line-height: 1.5; max-width: 52ch; }
+
+/* ---------- Página da modalidade ---------- */
+.hero--aula .hero__content { min-height: clamp(420px, 62svh, 620px); }
+.hero--aula .section-title { font-size: clamp(3.25rem, 7.4vw, 6rem); overflow-wrap: anywhere; }
+.voltar { margin-bottom: 1rem; }
+.voltar a { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; font-weight: 600; }
+.voltar a:hover { text-decoration: underline 2px; text-underline-offset: .3em; }
+.voltar svg { width: 20px; height: 20px; }
+.aula { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: clamp(2.5rem, 6vw, 5.5rem); align-items: start; }
+.aula .lead { margin-top: 1.5rem; color: #fff; }
+.ficha > div { display: grid; grid-template-columns: 8rem 1fr; gap: 1rem; padding-block: 1rem; border-top: 1px solid var(--line); }
+.ficha > div:last-child { border-bottom: 1px solid var(--line); }
+.ficha dt { color: var(--text-dim); }
+.ficha dd { color: #fff; font-weight: 500; line-height: 1.5; }
+.claro .ficha > div { border-color: rgba(0, 0, 0, .25); }
+.claro .ficha dt { color: var(--paper-ink); font-weight: 600; }
+.claro .ficha dd { color: var(--paper-dim); font-weight: 400; }
+
+/* ---------- Cartões de modalidade ---------- */
+.cartoes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.5rem 1.5rem; }
+.cartao { position: relative; display: flex; flex-direction: column; }
+.cartao[hidden] { display: none; }
+.cartao .midia { order: -1; aspect-ratio: 5 / 4; border-radius: var(--radius); }
+.cartao h3 { margin-top: 1rem; font: italic 800 2rem/1 var(--display); text-transform: uppercase; color: #fff; }
+.cartao p { margin-top: .5rem; text-wrap: pretty; }
+.cartao a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
+.cartao a:hover h3 { text-decoration: underline 3px var(--red); text-underline-offset: .15em; }
+.cartao a:focus-visible { outline: none; }
+.cartao:has(a:focus-visible) { outline: 3px solid currentColor; outline-offset: 6px; }
+.claro .cartao h3 { color: var(--paper-ink); }
+.claro .cartao p { color: var(--paper-dim); }
+
+.filtros { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 2rem; }
+.filtros[hidden] { display: none; }
+.filtros button {
+    min-height: 44px; padding: .4rem 1.1rem; background: none; border: 2px solid currentColor; border-radius: var(--radius);
+    font: italic 600 1.15rem/1 var(--display); text-transform: uppercase; cursor: pointer; transition: background-color .2s, color .2s;
+}
+.filtros button:hover { background: rgba(127, 127, 127, .22); }
+.filtros button[aria-pressed="true"] { background: var(--red); border-color: var(--red); color: #fff; }
+
+/* ---------- Grade ---------- */
+.grade { display: grid; grid-template-columns: repeat(var(--dias), minmax(0, 1fr)); gap: .75rem; }
+.grade__dia h3 { padding-bottom: .6rem; border-bottom: 3px solid var(--paper-ink); font: italic 800 1.5rem/1 var(--display); text-transform: uppercase; }
+.grade__dia--hoje h3 { color: var(--red); border-color: var(--red); }
+.grade__dia li { border-bottom: 1px solid rgba(0, 0, 0, .2); }
+.grade__dia li[hidden] { display: none; }
+.grade__dia li a { display: block; padding-block: .8rem; line-height: 1.35; }
+.grade__dia .hora { display: block; font-size: 1rem; color: var(--paper-dim); }
+.grade__dia li strong { font-weight: 600; font-size: 1.125rem; }
+.grade__dia li a:hover strong { text-decoration: underline 2px var(--red); text-underline-offset: .25em; }
+.grade__vazio { padding-block: .8rem; color: var(--paper-dim); }
+
+/* ---------- Planos ---------- */
+.tabela { overflow-x: auto; }
+.tabela table { width: 100%; min-width: 760px; border-collapse: collapse; }
+.tabela th, .tabela td { padding: 1rem; text-align: left; border-bottom: 1px solid var(--line); vertical-align: middle; }
+.tabela thead th { font: italic 800 1.4rem/1.05 var(--display); text-transform: uppercase; color: #fff; border-bottom: 3px solid var(--red); vertical-align: bottom; }
+.tabela tbody th { font-weight: 500; color: #fff; padding-left: 0; }
+.tem svg { width: 24px; height: 24px; color: #fff; stroke-width: 3; }
+.nao-tem { color: var(--text-dim); }
+
+.faq { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 2rem clamp(2rem, 5vw, 4.5rem); }
+.faq details { border-top: 2px solid var(--paper-ink); }
+.faq details:last-child { border-bottom: 2px solid var(--paper-ink); }
+.faq summary { padding-block: 1.1rem; font-size: 1.1875rem; font-weight: 600; cursor: pointer; }
+.faq summary::marker { color: var(--red); }
+.faq details p { padding-bottom: 1.25rem; max-width: 60ch; }
+
+/* ---------- Academia ---------- */
+.claro + .galeria { padding-top: var(--section); }
+.sobre__text .acoes { margin-top: 2rem; }
+.extras { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.extras .ficha { margin-top: 1.75rem; }
+.extras .ficha > div { grid-template-columns: 11rem 1fr; }
+.sobre__video[controls] { aspect-ratio: 9 / 16; max-height: 720px; width: auto; max-width: 100%; margin-inline: auto; }
+.professor__bio { margin-top: .6rem !important; }
+
+/* ---------- Lista da reunião ---------- */
+.pendencias { columns: 2; column-gap: 4rem; }
+.pendencias section { break-inside: avoid; margin-bottom: 2.75rem; }
+.pendencias h2 { padding-bottom: .5rem; border-bottom: 3px solid var(--paper-ink); font: italic 800 1.9rem/1 var(--display); text-transform: uppercase; }
+.pendencias h2 a:hover { color: var(--red); }
+.pendencias li { display: grid; grid-template-columns: 6.25rem 1fr; gap: .75rem; padding-block: .75rem; border-bottom: 1px solid rgba(0, 0, 0, .2); line-height: 1.45; break-inside: avoid; }
+.pendencias li strong { font-weight: 600; }
+.tipo { justify-self: start; align-self: start; padding: .1rem .5rem; border-radius: 2px; font-size: .9375rem; font-weight: 600; background: #ffd23f; color: #2a2000; }
+.tipo--preencher { background: var(--paper-ink); color: #fff; }
+.tipo--gravar { background: var(--red); color: #fff; }
+
+@media (max-width: 1000px) {
+    .cartoes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grade { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.25rem; }
+}
+@media (max-width: 900px) {
+    .servico__info > p { margin-bottom: 1.25rem; }
+    .aula, .faq, .extras { grid-template-columns: minmax(0, 1fr); }
+    .hero--aula .hero__content { min-height: 0; }
+    .hero .midia__aviso { left: 50%; bottom: 25%; }
+    .hero .pausar { bottom: 22%; }
+    .hero .midia__vazia { padding: 0 0 3rem; }
+    .hero .midia__vazia svg { width: 110px; }
+    .pendencias { columns: 1; }
+}
+@media (max-width: 620px) {
+    .cartoes { grid-template-columns: minmax(0, 1fr); }
+    .grade { grid-template-columns: minmax(0, 1fr); }
+    .grade__dia li a { display: grid; grid-template-columns: 7.5rem 1fr; align-items: baseline; }
+    .ficha > div { grid-template-columns: 6.5rem 1fr; }
+    .extras .ficha > div { grid-template-columns: 1fr; gap: .15rem; }
+    .faixa-proposta { text-align: left; }
+}
+@media print {
+    .header, .footer, .fab-whatsapp, .faixa-proposta, .topo .acoes { display: none !important; }
+    .topo, .secao.claro { background: #fff; color: #000; padding-block: 1rem; }
+    .topo .section-title { color: #000; font-size: 2.5rem; }
+}
