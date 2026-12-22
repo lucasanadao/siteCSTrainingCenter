@@ -39,3 +39,14 @@ node site/build.mjs
 ```
 
 O nome (`danca`) é o do arquivo da modalidade. O clipe entra sozinho na página, no carrossel e na lista.
+
+## Mostrar os dois modelos no site no ar
+
+Com a `main` em outra pasta (`git worktree add ../site-main main`):
+
+```
+node site/build.mjs
+node site/previa.mjs ../site-main/docs
+```
+
+Depois faça commit e push da `main`. O modelo novo fica em `/novo/` e o botão de troca aparece nele e em `/?comparar`.
