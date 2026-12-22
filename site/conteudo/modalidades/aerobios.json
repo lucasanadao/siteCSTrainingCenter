@@ -1,0 +1,26 @@
+{
+  "ativo": true,
+  "ordem": 2,
+  "nome": "Aeróbios",
+  "grupo": "Treino livre",
+  "resumo": "Área completa com esteiras, bikes e elípticos para seu condicionamento cardiovascular.",
+  "comoE": {
+    "sugestao": "Esteira, bike, elíptico ou escada: você escolhe o aparelho e o professor ajuda a definir tempo e intensidade. Dá para fazer antes ou depois da musculação, ou num dia só de cardio."
+  },
+  "paraQuem": {
+    "sugestao": "Quem quer mais fôlego, gastar energia ou aquecer antes do treino"
+  },
+  "levar": {
+    "sugestao": "Toalha, garrafa de água e tênis"
+  },
+  "duracao": {
+    "sugestao": "De 20 a 40 minutos"
+  },
+  "professor": null,
+  "planos": {
+    "sugestao": "Todos os planos"
+  },
+  "horarioLivre": true,
+  "fotoAlt": "Aluna na escada e alunos nas esteiras da CS",
+  "icone": "<path d=\"M18 20V10\"/><path d=\"M12 20V4\"/><path d=\"M6 20v-6\"/>"
+}

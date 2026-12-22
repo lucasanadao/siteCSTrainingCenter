@@ -1,0 +1,125 @@
+{
+  "exemplo": true,
+  "aulas": [
+    {
+      "dia": 1,
+      "inicio": "06:00",
+      "fim": "06:50",
+      "modalidade": "funcional"
+    },
+    {
+      "dia": 3,
+      "inicio": "06:00",
+      "fim": "06:50",
+      "modalidade": "funcional"
+    },
+    {
+      "dia": 5,
+      "inicio": "06:00",
+      "fim": "06:50",
+      "modalidade": "funcional"
+    },
+    {
+      "dia": 2,
+      "inicio": "18:00",
+      "fim": "18:50",
+      "modalidade": "funcional"
+    },
+    {
+      "dia": 4,
+      "inicio": "18:00",
+      "fim": "18:50",
+      "modalidade": "funcional"
+    },
+    {
+      "dia": 1,
+      "inicio": "19:00",
+      "fim": "19:45",
+      "modalidade": "jump"
+    },
+    {
+      "dia": 3,
+      "inicio": "19:00",
+      "fim": "19:45",
+      "modalidade": "jump"
+    },
+    {
+      "dia": 2,
+      "inicio": "19:00",
+      "fim": "19:50",
+      "modalidade": "danca"
+    },
+    {
+      "dia": 4,
+      "inicio": "19:00",
+      "fim": "19:50",
+      "modalidade": "danca"
+    },
+    {
+      "dia": 1,
+      "inicio": "20:00",
+      "fim": "21:00",
+      "modalidade": "muay-thai"
+    },
+    {
+      "dia": 3,
+      "inicio": "20:00",
+      "fim": "21:00",
+      "modalidade": "muay-thai"
+    },
+    {
+      "dia": 5,
+      "inicio": "20:00",
+      "fim": "21:00",
+      "modalidade": "muay-thai"
+    },
+    {
+      "dia": 2,
+      "inicio": "08:00",
+      "fim": "08:50",
+      "modalidade": "pilates"
+    },
+    {
+      "dia": 4,
+      "inicio": "08:00",
+      "fim": "08:50",
+      "modalidade": "pilates"
+    },
+    {
+      "dia": 1,
+      "inicio": "17:00",
+      "fim": "17:50",
+      "modalidade": "pilates"
+    },
+    {
+      "dia": 3,
+      "inicio": "17:00",
+      "fim": "17:50",
+      "modalidade": "pilates"
+    },
+    {
+      "dia": 2,
+      "inicio": "07:00",
+      "fim": "07:50",
+      "modalidade": "na-medida"
+    },
+    {
+      "dia": 4,
+      "inicio": "07:00",
+      "fim": "07:50",
+      "modalidade": "na-medida"
+    },
+    {
+      "dia": 6,
+      "inicio": "07:00",
+      "fim": "08:00",
+      "modalidade": "cs-run"
+    },
+    {
+      "dia": 6,
+      "inicio": "09:00",
+      "fim": "09:45",
+      "modalidade": "jump"
+    }
+  ]
+}

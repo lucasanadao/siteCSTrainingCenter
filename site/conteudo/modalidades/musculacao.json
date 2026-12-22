@@ -1,0 +1,24 @@
+{
+  "ativo": true,
+  "ordem": 1,
+  "nome": "Musculação",
+  "grupo": "Treino livre",
+  "resumo": "Equipamentos modernos e atualizados para seu desenvolvimento físico com segurança e eficiência.",
+  "comoE": {
+    "sugestao": "Você chega, abre seu treino e tem professor no salão para corrigir postura, ajustar carga e tirar dúvida. O treino é montado para o seu objetivo e muda conforme você evolui."
+  },
+  "paraQuem": {
+    "sugestao": "Quem quer ganhar força, emagrecer, voltar de uma pausa ou começar do zero"
+  },
+  "levar": {
+    "sugestao": "Toalha, garrafa de água e tênis"
+  },
+  "duracao": {
+    "sugestao": "Cerca de 1 hora, no seu ritmo"
+  },
+  "professor": null,
+  "planos": "Todos os planos",
+  "horarioLivre": true,
+  "fotoAlt": "Aluno treinando na musculação da CS",
+  "icone": "<path d=\"M6 4v16M18 4v16M2 8h4M18 8h4M2 16h4M18 16h4M6 12h12\"/>"
+}

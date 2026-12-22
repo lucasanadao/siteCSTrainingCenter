@@ -1,0 +1,101 @@
+{
+  "destaque": {
+    "nome": "Musculação + Aulas",
+    "preco": "120",
+    "selo": "Mais popular",
+    "nota": "R$ 5 a mais que o plano Musculação, com todas as aulas coletivas.",
+    "itens": [
+      "Acesso à sala de musculação",
+      "Todas as aulas coletivas: Funcional, Jump, Dança e mais",
+      "Avaliação física",
+      "Acompanhamento de professor"
+    ]
+  },
+  "outros": [
+    {
+      "nome": "Musculação",
+      "preco": "115",
+      "texto": "Sala de musculação com equipamentos completos, avaliação física e acompanhamento de professor."
+    },
+    {
+      "nome": "Semestral VIP",
+      "preco": "105",
+      "nota": "6x sem juros, economia de R$ 90 no semestre",
+      "texto": "Tudo do plano Musculação + Aulas, com prioridade em horários e avaliação física mensal."
+    },
+    {
+      "nome": "Kids",
+      "preco": "80",
+      "texto": "Plano infantil especializado: 2 aulas de musculação e 1 de funcional por semana, com acompanhamento pedagógico."
+    }
+  ],
+  "comparativo": {
+    "colunas": [
+      "Musculação",
+      "Musculação + Aulas",
+      "Semestral VIP",
+      "Kids"
+    ],
+    "linhas": [
+      [
+        "Sala de musculação",
+        true,
+        true,
+        true,
+        "2x por semana"
+      ],
+      [
+        "Aulas coletivas",
+        false,
+        true,
+        true,
+        "Funcional, 1x por semana"
+      ],
+      [
+        "Avaliação física",
+        true,
+        true,
+        "Mensal",
+        null
+      ],
+      [
+        "Acompanhamento de professor",
+        true,
+        true,
+        true,
+        "Pedagógico"
+      ],
+      [
+        "Prioridade em horários",
+        false,
+        false,
+        true,
+        null
+      ]
+    ]
+  },
+  "perguntas": [
+    {
+      "p": "Posso conhecer antes de me matricular?",
+      "r": {
+        "sugestao": "Pode. Chame no WhatsApp e agende uma aula experimental."
+      }
+    },
+    {
+      "p": "Preciso pagar matrícula?",
+      "r": null
+    },
+    {
+      "p": "Quais são as formas de pagamento?",
+      "r": null
+    },
+    {
+      "p": "Dá para trocar de plano depois?",
+      "r": null
+    },
+    {
+      "p": "A partir de que idade vale o plano Kids?",
+      "r": null
+    }
+  ]
+}

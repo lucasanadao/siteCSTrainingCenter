@@ -1,0 +1,39 @@
+{
+  "pessoas": [
+    {
+      "nome": "Cristhian",
+      "cargo": "Fundador e Prof. de Educação Física",
+      "foto": "cristhian",
+      "foco": "18%",
+      "bio": null
+    },
+    {
+      "nome": "André",
+      "cargo": "Prof. de Educação Física",
+      "foto": "andre",
+      "foco": "20%",
+      "bio": null
+    },
+    {
+      "nome": "Rodrigo",
+      "cargo": "Prof. de Educação Física",
+      "foto": "rodrigo",
+      "foco": "10%",
+      "bio": null
+    },
+    {
+      "nome": "Karina",
+      "cargo": "Profa. de Educação Física",
+      "foto": "karina",
+      "foco": "100%",
+      "bio": null
+    },
+    {
+      "nome": "Larissa",
+      "cargo": "Profa. de Pilates",
+      "foto": "larissa",
+      "foco": "0%",
+      "bio": null
+    }
+  ]
+}

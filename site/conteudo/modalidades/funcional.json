@@ -1,0 +1,24 @@
+{
+  "ativo": true,
+  "ordem": 3,
+  "nome": "Funcional",
+  "grupo": "Aulas coletivas",
+  "resumo": "Aulas dinâmicas com movimentos funcionais que melhoram sua performance no dia a dia.",
+  "comoE": {
+    "sugestao": "A turma passa por estações com exercícios de força, equilíbrio e agilidade. Cada um faz na própria intensidade, e a aula muda sempre."
+  },
+  "paraQuem": {
+    "sugestao": "Quem enjoa de treino repetido e gosta de treinar em grupo"
+  },
+  "levar": {
+    "sugestao": "Toalha, garrafa de água e tênis"
+  },
+  "duracao": {
+    "sugestao": "50 minutos"
+  },
+  "professor": null,
+  "planos": "Musculação + Aulas e Semestral VIP",
+  "horarioLivre": false,
+  "fotoAlt": null,
+  "icone": "<polygon points=\"13 2 3 14 12 14 11 22 21 10 12 10 13 2\"/>"
+}

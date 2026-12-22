@@ -1,0 +1,18 @@
+{
+  "ativo": true,
+  "ordem": 9,
+  "nome": "Na Medida",
+  "grupo": "Projetos",
+  "resumo": "Grupo focado em hábitos, superação e evolução no ritmo de cada uma.",
+  "comoE": {
+    "sugestao": "Um grupo de mulheres que treina e muda hábitos junto, com metas possíveis e acompanhamento da equipe do começo ao fim."
+  },
+  "paraQuem": "Mulheres",
+  "levar": null,
+  "duracao": null,
+  "professor": null,
+  "planos": null,
+  "horarioLivre": false,
+  "fotoAlt": null,
+  "icone": "<path d=\"M3 17l6-6 4 4 8-8\"/><path d=\"M15 7h6v6\"/>"
+}

@@ -1,0 +1,47 @@
+{
+  "nome": "CS Training Center",
+  "url": "https://lucasanadao.github.io/siteCSTrainingCenter/",
+  "whatsapp": "5519983507646",
+  "telefone": "(19) 98350-7646",
+  "instagram": "cs_trainingcenter",
+  "endereco": {
+    "rua": "R. João Ribeiro da Luz, 433",
+    "bairro": "Centro",
+    "cidade": "São Sebastião da Grama",
+    "uf": "SP",
+    "cep": "13790-000"
+  },
+  "horarios": [
+    {
+      "dias": "Seg. a Sex.",
+      "horas": "05:00–22:00"
+    },
+    {
+      "dias": "Sáb. e Dom.",
+      "horas": "07:00–11:00"
+    }
+  ],
+  "aulaExperimental": {
+    "sugestao": "Agende uma aula experimental e conheça a CS antes de se matricular."
+  },
+  "extras": [
+    {
+      "titulo": "Avaliação física",
+      "texto": {
+        "sugestao": "Gratuita para quem é aluno, para saber de onde você está partindo."
+      }
+    },
+    {
+      "titulo": "Treino no celular",
+      "texto": {
+        "sugestao": "Seu treino personalizado fica no aplicativo da CS, com a execução de cada exercício."
+      }
+    },
+    {
+      "titulo": "Equipe multidisciplinar",
+      "texto": {
+        "sugestao": "Fisioterapeuta e nutricionista trabalhando junto com os professores."
+      }
+    }
+  ]
+}

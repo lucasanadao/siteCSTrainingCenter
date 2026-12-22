@@ -1,0 +1,26 @@
+{
+  "ativo": true,
+  "ordem": 5,
+  "nome": "Dança",
+  "grupo": "Aulas coletivas",
+  "resumo": "Aulas animadas que combinam movimento, ritmo e diversão para resultados físicos e bem-estar.",
+  "comoE": {
+    "sugestao": "A aula começa com um aquecimento leve e depois a coreografia é montada em partes, até a turma dançar a música inteira. Não precisa saber dançar."
+  },
+  "paraQuem": {
+    "sugestao": "Quem quer se mexer sem sentir que está treinando"
+  },
+  "levar": {
+    "sugestao": "Roupa leve, tênis e água"
+  },
+  "duracao": {
+    "sugestao": "50 minutos"
+  },
+  "professor": {
+    "sugestao": "Fernanda de Paula"
+  },
+  "planos": "Musculação + Aulas e Semestral VIP",
+  "horarioLivre": false,
+  "fotoAlt": null,
+  "icone": "<path d=\"M9 18V5l12-2v13\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><circle cx=\"18\" cy=\"16\" r=\"3\"/>"
+}

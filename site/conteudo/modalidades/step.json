@@ -1,0 +1,16 @@
+{
+  "ativo": false,
+  "ordem": 10,
+  "nome": "Step",
+  "grupo": "Aulas coletivas",
+  "resumo": "Aula coreografada na plataforma de step.",
+  "comoE": null,
+  "paraQuem": null,
+  "levar": null,
+  "duracao": null,
+  "professor": null,
+  "planos": null,
+  "horarioLivre": false,
+  "fotoAlt": null,
+  "icone": "<path d=\"M3 20h6v-6h6V8h6\"/>"
+}

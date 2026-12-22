@@ -1,0 +1,22 @@
+{
+  "ativo": true,
+  "ordem": 8,
+  "nome": "CS Run",
+  "grupo": "Projetos",
+  "resumo": "Projeto de corrida da CS, com incentivo, preparação e participação em provas.",
+  "comoE": {
+    "sugestao": "O grupo treina junto e se prepara para provas da região. Tem espaço para quem está nos primeiros quilômetros e para quem já corre."
+  },
+  "paraQuem": {
+    "sugestao": "Quem quer começar a correr ou melhorar o tempo com um grupo"
+  },
+  "levar": {
+    "sugestao": "Tênis de corrida, roupa leve e água"
+  },
+  "duracao": null,
+  "professor": null,
+  "planos": null,
+  "horarioLivre": false,
+  "fotoAlt": null,
+  "icone": "<circle cx=\"12\" cy=\"13\" r=\"8\"/><path d=\"M12 9v4l2.5 2\"/><path d=\"M9.5 2h5\"/>"
+}

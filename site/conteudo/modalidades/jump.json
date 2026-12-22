@@ -1,0 +1,24 @@
+{
+  "ativo": true,
+  "ordem": 4,
+  "nome": "Jump",
+  "grupo": "Aulas coletivas",
+  "resumo": "Aulas na mini-cama elástica que trabalham equilíbrio, coordenação e queima calórica intensa.",
+  "comoE": {
+    "sugestao": "Cada aluno tem a sua mini-cama elástica. A professora ou o professor puxa a sequência no ritmo da música, e a turma vai junto. Quem está começando faz a versão mais leve dos passos."
+  },
+  "paraQuem": {
+    "sugestao": "Quem quer suar bastante com pouco impacto e muita música"
+  },
+  "levar": {
+    "sugestao": "Tênis firme no pé, toalha e água"
+  },
+  "duracao": {
+    "sugestao": "45 minutos"
+  },
+  "professor": null,
+  "planos": "Musculação + Aulas e Semestral VIP",
+  "horarioLivre": false,
+  "fotoAlt": "Turma de jump com as mini-camas elásticas",
+  "icone": "<path d=\"M22 12h-4l-3 9L9 3l-3 9H2\"/>"
+}

@@ -1,0 +1,25 @@
+{
+  "ativo": true,
+  "ordem": 7,
+  "nome": "Pilates",
+  "grupo": "Aulas coletivas",
+  "resumo": "Método que fortalece o core, melhora a postura, flexibilidade e proporciona bem-estar físico e mental.",
+  "comoE": {
+    "sugestao": "Movimentos lentos e controlados, com atenção à respiração e ao alinhamento. A professora acompanha de perto e adapta o exercício para cada aluno."
+  },
+  "paraQuem": {
+    "sugestao": "Quem quer cuidar da postura, ganhar mobilidade ou treinar com mais calma"
+  },
+  "levar": {
+    "sugestao": "Roupa confortável, meia e água"
+  },
+  "duracao": {
+    "sugestao": "50 minutos"
+  },
+  "professor": "Larissa",
+  "planos": null,
+  "horarioLivre": false,
+  "fotoAlt": "Larissa, professora de pilates, sentada na bola",
+  "icone": "<path d=\"M2 8c3.3-3 6.7-3 10 0s6.7 3 10 0\"/><path d=\"M2 16c3.3-3 6.7-3 10 0s6.7 3 10 0\"/>",
+  "fotoFoco": "50% 0%"
+}
