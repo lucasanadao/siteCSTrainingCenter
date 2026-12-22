@@ -7,7 +7,7 @@
     <meta name="keywords" content="academia, musculação, funcional, São Sebastião da Grama, CS Training Center, muay thai, jump, dança, pilates">
     <meta name="robots" content="index, follow">
     <meta name="author" content="CS Training Center">
-    <meta name="theme-color" content="#111111">
+    <meta name="theme-color" content="#141414">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="CS Training Center | Seu Corpo, Sua Casa">
@@ -76,11 +76,7 @@
     }
     </script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="preload" as="image" href="assets/images/web/hero.webp">
+    <link rel="preload" as="font" type="font/woff2" href="assets/fonts/barlow-condensed-800i.woff2" crossorigin>
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -88,33 +84,22 @@
     <a href="#home" class="skip-link">Pular para o conteúdo</a>
 
     <!-- ========== HEADER ========== -->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="#home" class="nav__logo" aria-label="CS Training Center - Página inicial">
-                <img src="assets/icons/logo-claro.webp" alt="CS Training Center" width="600" height="300">
+    <header class="header">
+        <nav class="nav container" aria-label="Principal">
+            <a href="#home" class="nav__logo" aria-label="CS Training Center, início">
+                <img src="assets/icons/logo-claro.webp" alt="" width="600" height="300">
             </a>
-
             <button class="nav__toggle" id="navToggle" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="navMenu">
-                <span></span>
-                <span></span>
-                <span></span>
+                <span></span><span></span><span></span>
             </button>
-
             <ul class="nav__menu" id="navMenu" role="list">
-                <li><a href="#sobre" class="nav__link">Sobre</a></li>
                 <li><a href="#servicos" class="nav__link">Serviços</a></li>
                 <li><a href="#planos" class="nav__link">Planos</a></li>
+                <li><a href="#sobre" class="nav__link">Sobre</a></li>
                 <li><a href="#galeria" class="nav__link">Galeria</a></li>
                 <li><a href="#equipe" class="nav__link">Equipe</a></li>
                 <li><a href="#contato" class="nav__link">Contato</a></li>
-                <li>
-                    <a href="https://wa.me/5519983507646?text=Olá!%20Quero%20saber%20mais%20sobre%20a%20CS%20Training%20Center."
-                       class="nav__link nav__link--cta"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Matricule-se
-                    </a>
-                </li>
+                <li><a href="https://wa.me/5519983507646?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20CS%20Training%20Center." class="nav__link nav__link--cta" target="_blank" rel="noopener noreferrer">Matricule-se</a></li>
             </ul>
         </nav>
     </header>
@@ -123,97 +108,32 @@
 
         <!-- ========== HERO ========== -->
         <section class="hero" aria-label="Apresentação da academia">
-            <div class="hero__overlay" aria-hidden="true"></div>
             <div class="hero__content container">
-                <h1 class="hero__title">
+                <h1>
                     <img src="assets/icons/slogan.webp" alt="" class="hero__slogan-img" width="1200" height="473">
-                    <span class="visually-hidden">CS Training Center — Seu Corpo, Sua Casa</span>
+                    <span class="visually-hidden">CS Training Center: Seu Corpo, Sua Casa</span>
                 </h1>
-                <p class="hero__subtitle">
-                    Estrutura de ponta, equipe dedicada e um ambiente que faz você querer voltar todos os dias.
-                </p>
-                <p class="hero__local">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                    Academia em São Sebastião da Grama
-                </p>
+                <p class="hero__subtitle">Estrutura de ponta, equipe dedicada e um ambiente que faz você querer voltar todos os dias.</p>
                 <div class="hero__actions">
-                    <a href="https://wa.me/5519983507646?text=Olá!%20Quero%20saber%20mais%20sobre%20a%20CS%20Training%20Center."
-                       class="btn btn--primary"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Matricule-se Agora
-                    </a>
-                    <a href="#sobre" class="btn btn--outline">Conheça a Academia</a>
-                </div>
-                <ul class="hero__trust" role="list" aria-label="Destaques da academia">
-                    <li><strong>5</strong> anos de história</li>
-                    <li><strong>30+</strong> aparelhos</li>
-                    <li><strong>7+</strong> modalidades</li>
-                </ul>
-            </div>
-            <a href="#sobre" class="hero__scroll" aria-label="Rolar para a próxima seção">
-                <span></span>
-            </a>
-        </section>
-
-        <!-- ========== SOBRE ========== -->
-        <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
-            <div class="container">
-                <div class="section-header">
-                    <h2 class="section-title" id="sobre-titulo">Sobre a CS Training Center</h2>
-                </div>
-                <div class="sobre__grid">
-                    <div class="sobre__text">
-                        <p>
-                            A CS Training Center está completando 5 anos de história em São Sebastião da Grama.
-                            Nascemos com um propósito claro: transformar o conceito de academia na nossa cidade. Trouxemos para o interior o padrão das grandes academias, elevando o nível de estrutura, atendimento e experiência.
-                        </p>
-                        <p>
-                            Hoje, contamos com equipamentos de última geração, com marcas presentes nos melhores centros de treinamento do país. Nossa área de aeróbico é moderna e completa, com esteiras, escada Matrix e aparelhos novos, pensados para entregar performance, conforto e segurança.
-                        </p>
-                        <p>
-                            Mas a CS vai além da estrutura. Construímos uma identidade própria — o jeito CS de ser. Um ambiente irreverente, profissional e ao mesmo tempo próximo. Aqui, não existe apenas a relação entre professor e aluno: existe conexão, acompanhamento de verdade e um sentimento de pertencimento.
-                        </p>
-                        <div class="sobre__stats" aria-label="Números da academia">
-                            <div class="stat">
-                                <span class="stat__number">5</span>
-                                <span class="stat__label">Professores</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat__number">7<span class="stat__plus">+</span></span>
-                                <span class="stat__label">Modalidades</span>
-                            </div>
-                            <div class="stat">
-                                <span class="stat__number">5</span>
-                                <span class="stat__label">Anos de história</span>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="sobre__media">
-                        <video
-                            id="sobreVideo"
-                            class="sobre__video"
-                            src="assets/video/sobre.mp4"
-                            poster="assets/images/web/galeria/img_1456.webp"
-                            muted
-                            loop
-                            playsinline
-                            preload="metadata"
-                            aria-label="Tour pela CS Training Center"
-                            width="600" height="460">
-                            Seu navegador não suporta vídeo HTML5.
-                        </video>
-                        <button type="button" class="sobre__video-toggle" id="sobreVideoToggle" aria-label="Ativar som do vídeo" aria-pressed="false">
-                            <svg class="icon-muted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
-                            <svg class="icon-unmuted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
-                        </button>
-                    </div>
+                    <a href="https://wa.me/5519983507646?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20CS%20Training%20Center." class="btn btn--branco" target="_blank" rel="noopener noreferrer">Matricule-se agora</a>
+                    <a href="#planos" class="btn btn--outline">Ver planos</a>
                 </div>
             </div>
+            <div class="hero__foto">
+                <img src="assets/images/web/galeria/img_1456.webp" alt="Alunos treinando no salão de musculação da CS" width="1132" height="1500" fetchpriority="high">
+            </div>
         </section>
+        <div class="fatos">
+            <ul class="container" role="list" aria-label="Informações rápidas">
+                <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg><span><strong>Seg. a Sex. <span class="hora">05:00–22:00</span></strong>Sáb. e Dom. <span class="hora">07:00–11:00</span></span></li>
+                <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><strong>São Sebastião da Grama, SP</strong><a href="https://www.google.com/maps/search/?api=1&amp;query=R.+Jo%C3%A3o+Ribeiro+da+Luz%2C+433%2C+S%C3%A3o+Sebasti%C3%A3o+da+Grama%2C+SP" target="_blank" rel="noopener noreferrer">R. João Ribeiro da Luz, 433</a></span></li>
+                <li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 4v16M18 4v16M2 8h4M18 8h4M2 16h4M18 16h4M6 12h12"/></svg><span><strong>Musculação por R$ 115/mês</strong><a href="#planos">Com todas as aulas, R$ 120</a></span></li>
+            </ul>
+        </div>
 
         <!-- ========== SERVIÇOS ==========
-             Para completar: troque os <dd class="a-definir"> pelos dados reais (sem a classe)
+             Para completar: troque os <dd class="a-definir"> pelos dados reais e tire a classe
+             (enquanto ela existir, a linha fica escondida)
              e os blocos .servico__media--vazio por uma <img> como a dos outros serviços. -->
         <section class="servicos" id="servicos" aria-labelledby="servicos-titulo">
             <div class="container">
@@ -288,7 +208,6 @@
                     <li class="servico" id="servico-funcional">
                         <div class="servico__media servico__media--vazio">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-                            <span>Foto em breve</span>
                         </div>
                         <div class="servico__info">
                             <h3>Funcional</h3>
@@ -339,7 +258,6 @@
                     <li class="servico" id="servico-danca">
                         <div class="servico__media servico__media--vazio">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-                            <span>Foto em breve</span>
                         </div>
                         <div class="servico__info">
                             <h3>Dança</h3>
@@ -365,7 +283,6 @@
                     <li class="servico" id="servico-muay-thai">
                         <div class="servico__media servico__media--vazio">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M6 20v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg>
-                            <span>Foto em breve</span>
                         </div>
                         <div class="servico__info">
                             <h3>Muay Thai</h3>
@@ -416,7 +333,6 @@
                     <li class="servico" id="servico-cs-run">
                         <div class="servico__media servico__media--vazio">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9.5 2h5"/></svg>
-                            <span>Foto em breve</span>
                         </div>
                         <div class="servico__info">
                             <h3>CS Run</h3>
@@ -442,7 +358,6 @@
                     <li class="servico" id="servico-na-medida">
                         <div class="servico__media servico__media--vazio">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
-                            <span>Foto em breve</span>
                         </div>
                         <div class="servico__info">
                             <h3>Na Medida</h3>
@@ -479,283 +394,195 @@
         </section>
 
         <!-- ========== PLANOS ========== -->
-        <section class="planos" id="planos" aria-labelledby="planos-titulo">
+        <section class="planos claro" id="planos" aria-labelledby="planos-titulo">
             <div class="container">
                 <div class="section-header">
                     <h2 class="section-title" id="planos-titulo">Nossos Planos</h2>
                     <p class="section-subtitle">Encontre o plano ideal para seus objetivos</p>
                 </div>
                 <div class="planos__grid">
-
-                    <article class="plano-card">
-                        <div class="plano-card__header">
-                            <h3>Musculação</h3>
-                            <div class="plano-card__price">
-                                <span class="price__currency">R$</span>
-                                <span class="price__value">115</span>
-                                <span class="price__period">/mês</span>
-                            </div>
-                        </div>
-                        <ul class="plano-card__features" aria-label="Benefícios do plano Musculação">
+                    <article class="plano plano--destaque">
+                        <p class="selo">Mais popular</p>
+                        <h3>Musculação + Aulas</h3>
+                        <p class="preco"><small>R$</small>120<small>/mês</small></p>
+                        <p class="nota">R$ 5 a mais que o plano Musculação, com todas as aulas coletivas.</p>
+                        <ul role="list">
                             <li>Acesso à sala de musculação</li>
-                            <li>Equipamentos completos</li>
+                            <li>Todas as aulas coletivas: Funcional, Jump, Dança e mais</li>
                             <li>Avaliação física</li>
                             <li>Acompanhamento de professor</li>
                         </ul>
-                        <a href="https://wa.me/5519983507646?text=Olá!%20Tenho%20interesse%20no%20plano%20Musculação."
-                           class="btn btn--primary"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Matricule-se
-                        </a>
+                        <a href="https://wa.me/5519983507646?text=Olá!%20Tenho%20interesse%20no%20plano%20Musculação%20%2B%20Aulas." class="btn btn--branco" target="_blank" rel="noopener noreferrer" aria-label="Matricule-se no plano Musculação + Aulas">Matricule-se</a>
                     </article>
-
-                    <article class="plano-card plano-card--featured">
-                        <div class="plano-card__badge">Mais Popular</div>
-                        <div class="plano-card__header">
-                            <h3>Musculação + Aulas</h3>
-                            <div class="plano-card__price">
-                                <span class="price__currency">R$</span>
-                                <span class="price__value">120</span>
-                                <span class="price__period">/mês</span>
+                    <div class="planos__lista">
+                        <article class="plano">
+                            <div>
+                                <h3>Musculação</h3>
                             </div>
-                        </div>
-                        <ul class="plano-card__features" aria-label="Benefícios do plano Musculação + Aulas">
-                            <li>Acesso à sala de musculação</li>
-                            <li>Todas as aulas coletivas</li>
-                            <li>Avaliação física</li>
-                            <li>Acompanhamento de professor</li>
-                            <li>Funcional, Jump, Dança e mais</li>
-                        </ul>
-                        <a href="https://wa.me/5519983507646?text=Olá!%20Tenho%20interesse%20no%20plano%20Musculação%20%2B%20Aulas."
-                           class="btn btn--primary"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Matricule-se
-                        </a>
-                    </article>
-
-                    <article class="plano-card plano-card--vip">
-                        <div class="plano-card__badge plano-card__badge--vip">VIP</div>
-                        <div class="plano-card__header">
-                            <h3>Semestral VIP</h3>
-                            <div class="plano-card__price">
-                                <span class="price__currency">R$</span>
-                                <span class="price__value">105</span>
-                                <span class="price__period">/mês</span>
+                            <p class="preco"><small>R$</small>115<small>/mês</small></p>
+                            <p>Sala de musculação com equipamentos completos, avaliação física e acompanhamento de professor.</p>
+                            <a href="https://wa.me/5519983507646?text=Olá!%20Tenho%20interesse%20no%20plano%20Musculação." class="btn btn--outline" target="_blank" rel="noopener noreferrer" aria-label="Matricule-se no plano Musculação">Matricule-se</a>
+                        </article>
+                        <article class="plano">
+                            <div>
+                                <h3>Semestral VIP</h3>
+                                <p class="nota">6x sem juros, economia de R$ 90 no semestre</p>
                             </div>
-                            <p class="plano-card__price-note">Em 6x sem juros · economia de R$&nbsp;90</p>
-                        </div>
-                        <ul class="plano-card__features" aria-label="Benefícios do plano VIP Semestral">
-                            <li>Tudo do plano Musculação + Aulas</li>
-                            <li>Parcelado em 6x sem juros</li>
-                            <li>Economia de R$&nbsp;90 no semestre</li>
-                            <li>Prioridade em horários</li>
-                            <li>Avaliação física mensal</li>
-                        </ul>
-                        <a href="https://wa.me/5519983507646?text=Olá!%20Tenho%20interesse%20no%20plano%20VIP%20Semestral."
-                           class="btn btn--primary"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Matricule-se
-                        </a>
-                    </article>
-
-                    <article class="plano-card">
-                        <div class="plano-card__header">
-                            <h3>Kids</h3>
-                            <div class="plano-card__price">
-                                <span class="price__currency">R$</span>
-                                <span class="price__value">80</span>
-                                <span class="price__period">/mês</span>
+                            <p class="preco"><small>R$</small>105<small>/mês</small></p>
+                            <p>Tudo do plano Musculação + Aulas, com prioridade em horários e avaliação física mensal.</p>
+                            <a href="https://wa.me/5519983507646?text=Olá!%20Tenho%20interesse%20no%20plano%20VIP%20Semestral." class="btn btn--outline" target="_blank" rel="noopener noreferrer" aria-label="Matricule-se no plano Semestral VIP">Matricule-se</a>
+                        </article>
+                        <article class="plano">
+                            <div>
+                                <h3>Kids</h3>
                             </div>
-                        </div>
-                        <ul class="plano-card__features" aria-label="Benefícios do plano Kids">
-                            <li>Plano infantil especializado</li>
-                            <li>2 aulas de musculação/semana</li>
-                            <li>1 aula de funcional/semana</li>
-                            <li>Acompanhamento pedagógico</li>
-                        </ul>
-                        <a href="https://wa.me/5519983507646?text=Olá!%20Tenho%20interesse%20no%20plano%20Kids."
-                           class="btn btn--primary"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Matricule-se
-                        </a>
-                    </article>
+                            <p class="preco"><small>R$</small>80<small>/mês</small></p>
+                            <p>Plano infantil especializado: 2 aulas de musculação e 1 de funcional por semana, com acompanhamento pedagógico.</p>
+                            <a href="https://wa.me/5519983507646?text=Olá!%20Tenho%20interesse%20no%20plano%20Kids." class="btn btn--outline" target="_blank" rel="noopener noreferrer" aria-label="Matricule-se no plano Kids">Matricule-se</a>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
 
+        <!-- ========== SOBRE ========== -->
+        <section class="sobre" id="sobre" aria-labelledby="sobre-titulo">
+            <div class="container sobre__grid">
+                <div class="sobre__media">
+                        <video
+                            id="sobreVideo"
+                            class="sobre__video"
+                            src="assets/video/sobre.mp4"
+                            poster="assets/images/web/galeria/img_2546.webp"
+                            muted
+                            loop
+                            playsinline
+                            preload="metadata"
+                            aria-label="Tour pela CS Training Center"
+                            width="600" height="460">
+                            Seu navegador não suporta vídeo HTML5.
+                        </video>
+                        <button type="button" class="sobre__video-toggle" id="sobreVideoToggle" aria-label="Ativar som do vídeo" aria-pressed="false">
+                            <svg class="icon-muted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>
+                            <svg class="icon-unmuted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                        </button>
+                </div>
+                <div class="sobre__text">
+                    <h2 class="section-title" id="sobre-titulo">Sobre a CS Training Center</h2>
+                    <p class="lead">A CS Training Center está completando 5 anos de história em São Sebastião da Grama.</p>
+                    <p>Nascemos com um propósito claro: transformar o conceito de academia na nossa cidade. Trouxemos para o interior o padrão das grandes academias, elevando o nível de estrutura, atendimento e experiência.</p>
+                    <p>Hoje, contamos com equipamentos de última geração, com marcas presentes nos melhores centros de treinamento do país. Nossa área de aeróbico é moderna e completa, com esteiras, escada Matrix e aparelhos novos, pensados para entregar performance, conforto e segurança.</p>
+                    <p>Mas a CS vai além da estrutura. Construímos uma identidade própria — o jeito CS de ser. Um ambiente irreverente, profissional e ao mesmo tempo próximo. Aqui, não existe apenas a relação entre professor e aluno: existe conexão, acompanhamento de verdade e um sentimento de pertencimento.</p>
+                    <ul class="sobre__numeros" role="list" aria-label="A academia em números">
+                        <li>5 anos de história</li>
+                        <li>30+ aparelhos</li>
+                        <li>7+ modalidades</li>
+                        <li>5 professores</li>
+                    </ul>
                 </div>
             </div>
         </section>
 
         <!-- ========== GALERIA ========== -->
         <section class="galeria" id="galeria" aria-labelledby="galeria-titulo">
-            <div class="container">
-                <div class="section-header section-header--light">
-                    <h2 class="section-title" id="galeria-titulo">Galeria</h2>
-                    <p class="section-subtitle">Arraste, toque nas miniaturas ou use as setas para navegar</p>
+            <div class="container section-header galeria__topo">
+                <h2 class="section-title" id="galeria-titulo">Galeria</h2>
+                <div class="galeria__botoes">
+                    <button type="button" id="galeriaPrev" aria-label="Fotos anteriores"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg></button>
+                    <button type="button" id="galeriaNext" aria-label="Próximas fotos"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
                 </div>
-                <div class="galeria-carousel" role="region" aria-label="Carrossel de fotos">
-                    <div class="galeria-carousel__viewport" id="galeriaViewport">
-                        <div class="galeria-carousel__track" id="galeriaTrack"></div>
-                    </div>
-                    <button class="galeria-carousel__nav galeria-carousel__nav--prev" id="galeriaPrev" aria-label="Foto anterior">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-                    </button>
-                    <button class="galeria-carousel__nav galeria-carousel__nav--next" id="galeriaNext" aria-label="Próxima foto">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-                    </button>
-                    <div class="galeria-carousel__counter" id="galeriaCounter" aria-live="polite"></div>
-                </div>
-                <div class="galeria-carousel__thumbs" id="galeriaThumbs" role="list" aria-label="Miniaturas da galeria"></div>
             </div>
+            <ul class="galeria__track" id="galeriaTrack" role="list" tabindex="0" aria-label="Fotos da academia">
+                <li><img src="assets/images/web/galeria/img_0366.webp" alt="Turma de jump na sala CS Box" width="844" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/img_1424.webp" alt="Aluno treinando no supino articulado" width="851" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/img_0424.webp" alt="Turma reunida na sala de aulas coletivas" width="1290" height="1250" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/img_2546.webp" alt="Escada e esteiras da área de aeróbicos" width="844" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/img_0268.webp" alt="Equipe e alunos reunidos na academia" width="844" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/img_1456.webp" alt="Salão de musculação com iluminação em LED" width="1132" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/img_1699.webp" alt="Aluno treinando costas na musculação" width="852" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/img_1715.webp" alt="Turma reunida na sala CS Box" width="844" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/img_2664.webp" alt="Equipe feminina da CS no salão de musculação" width="1138" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/img_1599.webp" alt="Alunos reunidos em frente à academia" width="844" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/img_2663.webp" alt="Fachada vermelha com o letreiro CS" width="1212" height="1500" loading="lazy" decoding="async"></li>
+                <li><img src="assets/images/web/galeria/hero.webp" alt="Fachada da CS Training Center vista da rua" width="1212" height="1500" loading="lazy" decoding="async"></li>
+            </ul>
         </section>
 
         <!-- ========== EQUIPE ========== -->
-        <section class="equipe" id="equipe" aria-labelledby="equipe-titulo">
+        <section class="equipe claro" id="equipe" aria-labelledby="equipe-titulo">
             <div class="container">
                 <div class="section-header">
                     <h2 class="section-title" id="equipe-titulo">Nossa Equipe</h2>
                     <p class="section-subtitle">Profissionais qualificados e dedicados ao seu resultado</p>
                 </div>
-                <div class="equipe__grid">
-
-                    <article class="professor-card">
-                        <div class="professor-card__photo">
-                            <img src="assets/images/web/equipe/cristhian.webp"
-                                 alt="Cristhian - Fundador e Professor de Educação Física"
-                                 loading="lazy" width="300" height="300">
-                        </div>
-                        <div class="professor-card__info">
-                            <h3>Cristhian</h3>
-                            <span>Fundador &amp; Prof. de Educação Física</span>
-                        </div>
-                    </article>
-
-                    <article class="professor-card">
-                        <div class="professor-card__photo">
-                            <img src="assets/images/web/equipe/andre.webp"
-                                 alt="André - Professor de Educação Física"
-                                 loading="lazy" width="300" height="300">
-                        </div>
-                        <div class="professor-card__info">
-                            <h3>André</h3>
-                            <span>Prof. de Educação Física</span>
-                        </div>
-                    </article>
-
-                    <article class="professor-card">
-                        <div class="professor-card__photo">
-                            <img src="assets/images/web/equipe/rodrigo.webp"
-                                 alt="Rodrigo - Professor de Educação Física"
-                                 loading="lazy" width="300" height="300">
-                        </div>
-                        <div class="professor-card__info">
-                            <h3>Rodrigo</h3>
-                            <span>Prof. de Educação Física</span>
-                        </div>
-                    </article>
-
-                    <article class="professor-card">
-                        <div class="professor-card__photo">
-                            <img src="assets/images/web/equipe/karina.webp"
-                                 alt="Karina - Professora de Educação Física"
-                                 loading="lazy" width="300" height="300">
-                        </div>
-                        <div class="professor-card__info">
-                            <h3>Karina</h3>
-                            <span>Profa. de Educação Física</span>
-                        </div>
-                    </article>
-
-                    <article class="professor-card">
-                        <div class="professor-card__photo">
-                            <img src="assets/images/web/equipe/larissa.webp"
-                                 alt="Larissa - Professora de Pilates"
-                                 loading="lazy" width="300" height="300">
-                        </div>
-                        <div class="professor-card__info">
-                            <h3>Larissa</h3>
-                            <span>Profa. de Pilates</span>
-                        </div>
-                    </article>
-
-                </div>
+                <ul class="equipe__grid" role="list">
+                    <li class="professor professor--fundador">
+                        <div class="professor__foto"><img src="assets/images/web/equipe/cristhian.webp" alt="Cristhian" width="640" height="920" loading="lazy" style="--foco: 18%"></div>
+                        <h3>Cristhian</h3>
+                        <p>Fundador e Prof. de Educação Física</p>
+                    </li>
+                    <li class="professor">
+                        <div class="professor__foto"><img src="assets/images/web/equipe/andre.webp" alt="André" width="640" height="853" loading="lazy" style="--foco: 20%"></div>
+                        <h3>André</h3>
+                        <p>Prof. de Educação Física</p>
+                    </li>
+                    <li class="professor">
+                        <div class="professor__foto"><img src="assets/images/web/equipe/rodrigo.webp" alt="Rodrigo" width="640" height="795" loading="lazy" style="--foco: 10%"></div>
+                        <h3>Rodrigo</h3>
+                        <p>Prof. de Educação Física</p>
+                    </li>
+                    <li class="professor">
+                        <div class="professor__foto"><img src="assets/images/web/equipe/karina.webp" alt="Karina" width="640" height="852" loading="lazy" style="--foco: 100%"></div>
+                        <h3>Karina</h3>
+                        <p>Profa. de Educação Física</p>
+                    </li>
+                    <li class="professor">
+                        <div class="professor__foto"><img src="assets/images/web/equipe/larissa.webp" alt="Larissa" width="640" height="787" loading="lazy" style="--foco: 0%"></div>
+                        <h3>Larissa</h3>
+                        <p>Profa. de Pilates</p>
+                    </li>
+                </ul>
             </div>
         </section>
 
         <!-- ========== CONTATO ========== -->
         <section class="contato" id="contato" aria-labelledby="contato-titulo">
-            <div class="container">
-                <div class="section-header section-header--light">
+            <div class="container contato__grid">
+                <div>
                     <h2 class="section-title" id="contato-titulo">Contato</h2>
-                </div>
-                <div class="contato__grid">
-                    <div class="contato__info">
-
-                        <a href="https://www.google.com/maps/search/?api=1&query=R.+Jo%C3%A3o+Ribeiro+da+Luz%2C+433%2C+S%C3%A3o+Sebasti%C3%A3o+da+Grama%2C+SP"
-                           target="_blank" rel="noopener noreferrer"
-                           class="contato__item contato__item--link">
-                            <div class="contato__icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-                            </div>
-                            <div>
-                                <h3>Endereço</h3>
-                                <address>
-                                    R. João Ribeiro da Luz, 433<br>
-                                    Centro, São Sebastião da Grama – SP<br>
-                                    CEP: 13790-000
-                                </address>
-                            </div>
-                        </a>
-
-                        <a href="https://wa.me/5519983507646" target="_blank" rel="noopener noreferrer"
-                           class="contato__item contato__item--link">
-                            <div class="contato__icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.44 2 2 0 0 1 3.58 1.25h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6.09 6.09l1.82-1.82a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7a2 2 0 0 1 1.72 2.02z"/></svg>
-                            </div>
-                            <div>
-                                <h3>WhatsApp</h3>
-                                <span>(19) 98350-7646</span>
-                            </div>
-                        </a>
-
-                        <a href="https://www.instagram.com/cs_trainingcenter/" target="_blank" rel="noopener noreferrer"
-                           class="contato__item contato__item--link">
-                            <div class="contato__icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                            </div>
-                            <div>
-                                <h3>Instagram</h3>
-                                <span>@cs_trainingcenter</span>
-                            </div>
-                        </a>
-
-                        <div class="contato__item">
-                            <div class="contato__icon" aria-hidden="true">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                            </div>
-                            <div>
-                                <h3>Horários</h3>
-                                <p><strong>Seg. a Sex.:</strong> 05:00–22:00</p>
-                                <p><strong>Sáb. e Dom.:</strong> 07:00–11:00</p>
-                            </div>
+                    <dl>
+                        <div>
+                            <dt>Endereço</dt>
+                            <dd><address>R. João Ribeiro da Luz, 433<br>Centro, São Sebastião da Grama – SP<br>CEP 13790-000</address></dd>
                         </div>
-
+                        <div>
+                            <dt>Horários</dt>
+                            <dd>Seg. a Sex. <span class="hora">05:00–22:00</span><br>Sáb. e Dom. <span class="hora">07:00–11:00</span></dd>
+                        </div>
+                        <div>
+                            <dt>WhatsApp</dt>
+                            <dd><a href="https://wa.me/5519983507646" target="_blank" rel="noopener noreferrer">(19) 98350-7646</a></dd>
+                        </div>
+                        <div>
+                            <dt>Instagram</dt>
+                            <dd><a href="https://www.instagram.com/cs_trainingcenter/" target="_blank" rel="noopener noreferrer">@cs_trainingcenter</a></dd>
+                        </div>
+                    </dl>
+                    <div class="contato__acoes">
+                        <a href="https://wa.me/5519983507646?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20CS%20Training%20Center." class="btn btn--primary" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+                        <a href="https://www.google.com/maps/search/?api=1&amp;query=R.+Jo%C3%A3o+Ribeiro+da+Luz%2C+433%2C+S%C3%A3o+Sebasti%C3%A3o+da+Grama%2C+SP" class="btn btn--outline" target="_blank" rel="noopener noreferrer">Como chegar</a>
                     </div>
-
-                    <div class="contato__map">
+                </div>
+                <div class="contato__map">
                         <iframe
                             src="https://maps.google.com/maps?q=R.+Jo%C3%A3o+Ribeiro+da+Luz%2C+433%2C+Centro%2C+S%C3%A3o+Sebasti%C3%A3o+da+Grama%2C+SP&output=embed&z=16"
                             width="100%"
                             height="100%"
-                            style="border:0;"
                             allowfullscreen=""
                             loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade"
                             title="Localização da CS Training Center no Google Maps">
                         </iframe>
-                    </div>
                 </div>
             </div>
         </section>
@@ -766,60 +593,20 @@
     <footer class="footer">
         <div class="container">
             <div class="footer__grid">
-
-                <div class="footer__brand">
-                    <a href="#home" aria-label="CS Training Center - Voltar ao início">
-                        <img src="assets/icons/logo-claro.webp" alt="CS Training Center" width="600" height="300" loading="lazy">
-                    </a>
-                    <p>Seu Corpo, Sua Casa</p>
-                    <div class="footer__social">
-                        <a href="https://www.instagram.com/cs_trainingcenter/"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           aria-label="Instagram da CS Training Center">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                        </a>
-                        <a href="https://wa.me/5519983507646"
-                           target="_blank"
-                           rel="noopener noreferrer"
-                           aria-label="WhatsApp da CS Training Center">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="footer__links">
-                    <h4>Navegação</h4>
-                    <ul role="list">
-                        <li><a href="#sobre">Sobre</a></li>
-                        <li><a href="#servicos">Serviços</a></li>
-                        <li><a href="#planos">Planos</a></li>
-                        <li><a href="#galeria">Galeria</a></li>
-                        <li><a href="#equipe">Equipe</a></li>
-                        <li><a href="#contato">Contato</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer__contact">
-                    <h4>Contato</h4>
-                    <address>
-                        R. João Ribeiro da Luz, 433<br>
-                        Centro, São Sebastião da Grama – SP
-                    </address>
-                    <a href="https://wa.me/5519983507646">(19) 98350-7646</a>
-                </div>
-
-                <div class="footer__hours">
-                    <h4>Horários</h4>
-                    <p><strong>Seg. a Sex.</strong><br>05:00–22:00</p>
-                    <p><strong>Sáb. e Dom.</strong><br>07:00–11:00</p>
-                </div>
-
+                <a href="#home" aria-label="CS Training Center, voltar ao início">
+                    <img src="assets/icons/logo-claro.webp" alt="" width="600" height="300" loading="lazy">
+                </a>
+                <ul role="list">
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#planos">Planos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#equipe">Equipe</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="https://www.instagram.com/cs_trainingcenter/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                </ul>
             </div>
-
-            <div class="footer__bottom">
-                <p>&copy; <span id="footerYear">2026</span> CS Training Center. Todos os direitos reservados.</p>
-            </div>
+            <p class="footer__legal">&copy; <span id="footerYear">2026</span> CS Training Center. Todos os direitos reservados.</p>
         </div>
     </footer>
 
@@ -835,221 +622,7 @@
         </svg>
     </a>
 
-    <!-- Back to top button -->
-    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
-    </button>
-
-    <script>
-    (function () {
-        // Mobile nav toggle
-        const toggle = document.getElementById('navToggle');
-        const menu   = document.getElementById('navMenu');
-
-        function setMenu(open) {
-            menu.classList.toggle('nav__menu--open', open);
-            toggle.classList.toggle('nav__toggle--open', open);
-            toggle.setAttribute('aria-expanded', open);
-            toggle.setAttribute('aria-label', open ? 'Fechar menu de navegação' : 'Abrir menu de navegação');
-            document.body.style.overflow = open ? 'hidden' : '';
-        }
-
-        toggle.addEventListener('click', () => setMenu(!menu.classList.contains('nav__menu--open')));
-        document.querySelectorAll('.nav__link').forEach(link => link.addEventListener('click', () => setMenu(false)));
-        document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape' && menu.classList.contains('nav__menu--open')) {
-                setMenu(false);
-                toggle.focus();
-            }
-        });
-        // Se a tela crescer com o menu aberto (ex.: girar o tablet), libera a rolagem
-        window.matchMedia('(min-width: 901px)').addEventListener('change', (e) => { if (e.matches) setMenu(false); });
-
-        // Sticky header + back-to-top visibility
-        const header     = document.getElementById('header');
-        const backToTop  = document.getElementById('backToTop');
-
-        window.addEventListener('scroll', () => {
-            const y = window.scrollY;
-            header.classList.toggle('header--scrolled', y > 60);
-            backToTop.classList.toggle('back-to-top--visible', y > 600);
-        }, { passive: true });
-
-        backToTop.addEventListener('click', () => {
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        });
-
-        // Marca no menu a seção que está na tela
-        const navLinks = new Map(
-            Array.from(document.querySelectorAll('.nav__link[href^="#"]')).map(a => [a.hash.slice(1), a])
-        );
-        const sectionObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                const link = navLinks.get(entry.target.id);
-                if (entry.isIntersecting) link.setAttribute('aria-current', 'true');
-                else link.removeAttribute('aria-current');
-            });
-        }, { rootMargin: '-45% 0px -55% 0px' });
-        navLinks.forEach((_, id) => sectionObserver.observe(document.getElementById(id)));
-
-        // Footer year
-        const yearEl = document.getElementById('footerYear');
-        if (yearEl) yearEl.textContent = new Date().getFullYear();
-
-        // Sobre video: play when visible, pause when not
-        const sobreVideo  = document.getElementById('sobreVideo');
-        const sobreToggle = document.getElementById('sobreVideoToggle');
-
-        if (sobreVideo) {
-            const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-                || Boolean(navigator.connection && navigator.connection.saveData);
-
-            const videoObserver = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting && !reduceMotion) {
-                        const p = sobreVideo.play();
-                        if (p && typeof p.catch === 'function') p.catch(() => {});
-                    } else {
-                        sobreVideo.pause();
-                    }
-                });
-            }, { threshold: 0.35 });
-            videoObserver.observe(sobreVideo);
-
-            if (sobreToggle) {
-                sobreToggle.addEventListener('click', () => {
-                    sobreVideo.muted = !sobreVideo.muted;
-                    const unmuted = !sobreVideo.muted;
-                    sobreToggle.setAttribute('aria-pressed', unmuted);
-                    sobreToggle.setAttribute('aria-label', unmuted ? 'Silenciar vídeo' : 'Ativar som do vídeo');
-                    sobreToggle.classList.toggle('sobre__video-toggle--on', unmuted);
-                    if (unmuted) {
-                        const p = sobreVideo.play();
-                        if (p && typeof p.catch === 'function') p.catch(() => {});
-                    }
-                });
-            }
-        }
-    })();
-    </script>
-
-    <script>
-    // Gallery Carousel
-    (function () {
-        const base   = 'assets/images/web/galeria/';
-        const images = [
-            { src: 'hero.webp',     alt: 'Fachada da CS Training Center' },
-            { src: 'img_0424.webp', alt: 'Turma reunida na sala de aulas coletivas' },
-            { src: 'img_1424.webp', alt: 'Aluno treinando no supino articulado' },
-            { src: 'img_1456.webp', alt: 'Salão de musculação com iluminação em LED' },
-            { src: 'img_1699.webp', alt: 'Aluno treinando costas na musculação' },
-            { src: 'img_1715.webp', alt: 'Turma reunida na sala CS Box' },
-            { src: 'img_2663.webp', alt: 'Fachada vermelha com o letreiro CS' },
-            { src: 'img_2664.webp', alt: 'Equipe feminina da CS no salão de musculação' },
-            { src: 'img_0268.webp', alt: 'Equipe e alunos reunidos na academia' },
-            { src: 'img_0366.webp', alt: 'Turma de jump na sala CS Box' },
-            { src: 'img_1599.webp', alt: 'Alunos reunidos em frente à academia' },
-            { src: 'img_2546.webp', alt: 'Escada e esteiras da área de aeróbicos' },
-        ];
-
-        const track    = document.getElementById('galeriaTrack');
-        const thumbsEl = document.getElementById('galeriaThumbs');
-        const counter  = document.getElementById('galeriaCounter');
-        const prevBtn  = document.getElementById('galeriaPrev');
-        const nextBtn  = document.getElementById('galeriaNext');
-        const viewport = document.getElementById('galeriaViewport');
-
-        if (!track) return;
-
-        let current = 0;
-        const total = images.length;
-
-        images.forEach((img, i) => {
-            const slide = document.createElement('div');
-            slide.className = 'galeria-carousel__slide';
-            const image = document.createElement('img');
-            image.src     = base + img.src;
-            image.alt     = img.alt;
-            image.loading = i === 0 ? 'eager' : 'lazy';
-            image.decoding = 'async';
-            slide.appendChild(image);
-            track.appendChild(slide);
-
-            const thumb = document.createElement('button');
-            thumb.className = 'galeria-carousel__thumb' + (i === 0 ? ' active' : '');
-            thumb.setAttribute('aria-label', 'Ver foto ' + (i + 1) + ' de ' + total);
-            thumb.setAttribute('role', 'listitem');
-            const tImg = document.createElement('img');
-            tImg.src     = base + 'thumbs/' + img.src;
-            tImg.alt     = '';
-            tImg.loading = 'lazy';
-            thumb.appendChild(tImg);
-            thumb.addEventListener('click', () => goTo(i));
-            thumbsEl.appendChild(thumb);
-        });
-
-        function update() {
-            track.style.transform = 'translateX(-' + (current * 100) + '%)';
-            counter.textContent   = (current + 1) + ' / ' + total;
-            Array.from(thumbsEl.children).forEach((t, i) => {
-                t.classList.toggle('active', i === current);
-            });
-            const activeThumb = thumbsEl.children[current];
-            if (activeThumb) {
-                activeThumb.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
-            }
-        }
-
-        function goTo(index) {
-            current = (index + total) % total;
-            update();
-        }
-
-        prevBtn.addEventListener('click', () => goTo(current - 1));
-        nextBtn.addEventListener('click', () => goTo(current + 1));
-
-        // Keyboard only when gallery in viewport
-        let galleryVisible = false;
-        const gallerySection = document.getElementById('galeria');
-        new IntersectionObserver((entries) => {
-            galleryVisible = entries[0].isIntersecting;
-        }, { threshold: 0.2 }).observe(gallerySection);
-
-        document.addEventListener('keydown', (e) => {
-            if (!galleryVisible) return;
-            if (e.key === 'ArrowLeft')  goTo(current - 1);
-            if (e.key === 'ArrowRight') goTo(current + 1);
-        });
-
-        // Touch / swipe
-        let touchStartX = 0;
-        viewport.addEventListener('touchstart', (e) => {
-            touchStartX = e.touches[0].clientX;
-        }, { passive: true });
-        viewport.addEventListener('touchend', (e) => {
-            const dx = e.changedTouches[0].clientX - touchStartX;
-            if (Math.abs(dx) > 50) goTo(current + (dx < 0 ? 1 : -1));
-        });
-
-        // Mouse drag (desktop)
-        let dragStartX = 0;
-        let isDragging = false;
-        viewport.addEventListener('mousedown', (e) => {
-            dragStartX = e.clientX;
-            isDragging = true;
-        });
-        viewport.addEventListener('mouseup', (e) => {
-            if (!isDragging) return;
-            isDragging = false;
-            const dx = e.clientX - dragStartX;
-            if (Math.abs(dx) > 50) goTo(current + (dx < 0 ? 1 : -1));
-        });
-        viewport.addEventListener('mouseleave', () => { isDragging = false; });
-
-        // Initial counter
-        counter.textContent = '1 / ' + total;
-    })();
-    </script>
+    <script src="assets/js/main.js" defer></script>
     <script src="assets/js/servicos.js" defer></script>
 
 </body>
